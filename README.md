@@ -37,7 +37,7 @@ Student-Management-System/
 └── README.md
 ```
 
----
+--- 
 
 ## ▶️ How to Run
 
