@@ -48,7 +48,7 @@ Student-Management-System/
 
 ---
 
-## 💻 Sample Output
+## 💻 Sample Output 
 
 ```
 ===== Student Management System =====
