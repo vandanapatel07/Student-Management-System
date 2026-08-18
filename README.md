@@ -69,7 +69,7 @@ Enter Choice:
 - Classes & Objects
 - Encapsulation
 - ArrayList
-- Loops
+- Loops 
 - Conditional Statements
 - Methods
 - User Input using Scanner
